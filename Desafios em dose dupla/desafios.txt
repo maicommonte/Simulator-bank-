@@ -1,0 +1,127 @@
+DESAFIO 1 — Sistema de Conta Bancária (OOP raiz)
+
+Crie uma classe ContaBancaria com:
+
+titular
+
+saldo (privado)
+
+métodos:
+
+depositar(double valor)
+
+sacar(double valor)
+
+getSaldo()
+
+Regras:
+
+Não permitir saque maior que o saldo.
+
+Não permitir depósito ou saque negativo.
+
+Mostrar mensagens claras no console.
+
+Objetivo:
+Testar encapsulamento, validação e controle de estado.
+
+⚡ DESAFIO 2 — Simulador de Login
+
+Crie um sistema simples que:
+
+Peça usuário e senha
+
+Tenha um usuário fixo salvo no código
+
+Permita no máximo 3 tentativas
+
+Após 3 erros → bloquear acesso
+
+Extra:
+Usar while ou for.
+
+Objetivo:
+Controle de fluxo + lógica + mentalidade de segurança básica.
+
+🧠 DESAFIO 3 — Gerenciador de Tarefas (ArrayList)
+
+Crie uma classe Tarefa com:
+
+descricao
+
+concluida (boolean)
+
+Depois:
+
+Criar um ArrayList<Tarefa>
+
+Permitir:
+
+adicionar tarefa
+
+listar tarefas
+
+marcar como concluída
+
+Objetivo:
+Manipulação de lista + objetos + iteração.
+
+Isso já começa a sair do nível “iniciante que só faz print”.
+
+🧩 DESAFIO 4 — Classe Produto com Regra de Negócio
+
+Crie uma classe Produto:
+
+nome
+
+preco
+
+estoque
+
+Regras:
+
+Não permitir preço negativo.
+
+Não permitir estoque negativo.
+
+Criar método vender(int quantidade)
+
+Se não tiver estoque suficiente → avisar.
+
+Se tiver → diminuir estoque.
+
+Objetivo:
+Forçar validação e responsabilidade da classe.
+
+Java é sobre disciplina estrutural.
+
+🚀 DESAFIO 5 — Mini Sistema de Plano (nível quase intermediário)
+
+Crie uma classe Plano com:
+
+tipo (FREE, PRO, PREMIUM)
+
+limiteDeUso
+
+usosAtuais
+
+Regras:
+
+Cada tipo tem um limite diferente.
+
+Criar método usarRecurso()
+
+Se passar do limite → lançar exceção personalizada.
+
+Criar classe de exceção customizada.
+
+Objetivo:
+Introduzir:
+
+Enum
+
+Exceção personalizada
+
+Regra de negócio real
+
+Aqui ele sai do básico e começa a pensar como dev de verdade.
